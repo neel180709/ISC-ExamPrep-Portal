@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISC Mock Test Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="logo" onclick="goHome()">ISC Prep Portal</div>
+    <button id="home-btn" class="nav-btn hidden" onclick="goHome()">Home</button>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. LANDING / HOME VIEW -->
+    <section id="view-home" class="view active">
+      <div class="hero-card">
+        <p class="badge">ISC Class 12 • 2027</p>
+        <h1 class="hero-title">Exam Prep with perfection</h1>
+        <p class="hero-subtitle">Your personal guide to lead towards ISC 100%</p>
+        <p class="hero-meta">Free mock tests, DPPs, notes, planner and many more</p>
+        <button class="primary-btn" onclick="openSubjects()">Start Prep</button>
+      </div>
+    </section>
+
+    <!-- 2. SUBJECT SELECTION VIEW -->
+    <section id="view-subjects" class="view">
+      <div class="section-header">
+        <h2>Choose Your Subject</h2>
+        <p>Select a subject to attempt mock tests or download study resources.</p>
+      </div>
+      <div id="subjects-grid" class="grid-2"></div>
+    </section>
+
+    <!-- 3. MOCK TESTS LIST VIEW (20 Slots) -->
+    <section id="view-tests" class="view">
+      <div class="section-header row-between">
+        <div>
+          <h2 id="tests-subject-title">Mock Tests</h2>
+          <p id="tests-subject-subtitle">20 Mock Tests</p>
+        </div>
+        <button class="secondary-btn" onclick="openSubjects()">Back to Subjects</button>
+      </div>
+      <div id="tests-grid" class="grid-tests"></div>
+    </section>
+
+    <!-- 4. DOWNLOAD RESOURCES VIEW -->
+    <section id="view-resources" class="view">
+      <div class="section-header row-between">
+        <div>
+          <h2 id="resources-subject-title">Download Resources</h2>
+          <p>PDFs and images uploaded for quick revision.</p>
+        </div>
+        <button class="secondary-btn" onclick="openSubjects()">Back to Subjects</button>
+      </div>
+      <div id="resources-grid" class="grid-2"></div>
+    </section>
+
+    <!-- 5. INSTRUCTIONS VIEW -->
+    <section id="view-instructions" class="view">
+      <div class="rect-box instruction-card">
+        <h2 id="inst-title">Mock Test Instructions</h2>
+        <ul id="inst-list" class="instruction-list"></ul>
+        <div class="action-row">
+          <button class="secondary-btn" onclick="backToTestsList()">Cancel</button>
+          <button class="primary-btn" onclick="startTest()">Start Test</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACTIVE TEST VIEW -->
+    <section id="view-exam" class="view">
+      <div class="exam-top-bar">
+        <span id="exam-title" class="exam-label"></span>
+        <span id="exam-timer" class="timer-pill hidden">60:00</span>
+      </div>
+
+      <div class="rect-box question-card">
+        <div class="q-meta">
+          <span id="q-counter">Question 1 of 20</span>
+        </div>
+        <p id="q-text" class="q-text"></p>
+        <div id="options-container" class="options-list"></div>
+
+        <div class="exam-controls">
+          <button class="secondary-btn" id="prev-btn" onclick="prevQuestion()">Previous</button>
+          <button class="secondary-btn" id="skip-btn" onclick="nextQuestion()">Skip / Next</button>
+          <button class="primary-btn hidden" id="finish-btn" onclick="openSubmitModal()">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RESULTS VIEW -->
+    <section id="view-results" class="view">
+      <div class="rect-box result-card">
+        <h2>Test Completed</h2>
+        <div class="score-display">
+          <span id="final-score">0</span> / <span id="total-marks">20</span>
+        </div>
+        <p id="result-subtitle" class="muted"></p>
+
+        <div class="answer-key-section">
+          <h3>Correct Answers</h3>
+          <div id="answer-key-grid" class="answer-key-grid"></div>
+        </div>
+
+        <button class="primary-btn" onclick="goHome()">Back to Home Screen</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SUBMIT CONFIRMATION POPUP -->
+  <div id="submit-modal" class="modal-overlay hidden">
+    <div class="rect-box modal-box">
+      <h3>Submit test?</h3>
+      <p>Are you sure you want to submit your answers?</p>
+      <div class="action-row">
+        <button class="secondary-btn" onclick="closeSubmitModal()">Not Yet</button>
+        <button class="primary-btn" onclick="submitTest()">Yes</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "english_language": [
+    {
+      "title": "Mock Test 1",
+      "questions": [
+        {
+          "q": "Choose the correct preposition: He insisted ___ going home immediately.",
+          "options": { "a": "on", "b": "at", "c": "for", "d": "to" },
+          "answer": "a"
+        },
+        {
+          "q": "Identify the passive voice of: 'She writes a letter.'",
+          "options": { "a": "A letter is written by her.", "b": "A letter was written by her.", "c": "A letter is being written by her.", "d": "A letter has been written by her." },
+          "answer": "a"
+        }
+      ]
+    },
+    {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ],
+  "english_literature": [
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ],
+  "physics": [
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ],
+  "chemistry": [
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ],
+  "maths": [
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ],
+  "computer_science": [
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {},
+    {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+  ]
+}

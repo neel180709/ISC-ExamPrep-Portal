@@ -1,0 +1,22 @@
+{
+  "english_language": [
+    { "name": "Grammar Quick Notes", "file": "resources/grammar-notes.pdf" },
+    { "name": "Prepositions Cheat Sheet", "file": "resources/prepositions.png" }
+  ],
+  "english_literature": [
+    { "name": "Macbeth Act III–V Revision", "file": "resources/macbeth-rev.pdf" }
+  ],
+  "physics": [
+    { "name": "Chapterwise Weightage Tool", "file": "resources/physics-weightage.pdf" },
+    { "name": "Short Notes", "file": "resources/physics-short-notes.png" },
+    { "name": "Electrostatics Mind Map", "file": "resources/electrostatics-map.png" },
+    { "name": "ISC 2027 Predicted Paper", "file": "resources/physics-predicted-2027.pdf" }
+  ],
+  "chemistry": [],
+  "maths": [
+    { "name": "30 Days Planner", "file": "resources/maths-30-days-planner.pdf" },
+    { "name": "Repeated Formulas Sheet", "file": "resources/maths-formulas.pdf" }
+  ],
+  "computer_science": []
+}
+
